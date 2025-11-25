@@ -1,0 +1,101 @@
+dealer_id,dealer_name,dealer_city,dealer_address,dealer_phone
+1,Toyota Palembang Pusat,Palembang,"Gg. Gardujati No. 772
+Bandung, Gorontalo 15569",(070) 885 3090
+2,Toyota Tangerang Pusat,Tangerang,"Jl. Kutai No. 697
+Madiun, Maluku 62598",+62 (23) 662 5468
+3,Toyota Bandung Utara,Bandung,"Gang Jayawijaya No. 905
+Tangerang, Gorontalo 20270",-4131
+4,Toyota Surabaya Timur,Surabaya,"Jalan Astana Anyar No. 426
+Dumai, Kalimantan Utara 97542",+62 (395) 136-0328
+5,Toyota Surabaya Pusat,Surabaya,"Jalan Moch. Toha No. 2
+Padang Sidempuan, Sumatera Utara 10383",(0650) 517-8941
+6,Toyota Depok Selatan,Depok,"Gg. M.T Haryono No. 1
+Bekasi, Nusa Tenggara Barat 52337",+62 (007) 954-5518
+7,Toyota Jakarta Timur,Jakarta,"Gg. Merdeka No. 15
+Kota Administrasi Jakarta Selatan, Kepulauan Riau 19887",(069) 343-3742
+8,Toyota Bekasi Utara,Bekasi,"Gang Jend. Sudirman No. 295
+Sorong, SS 42414",817180873
+9,Toyota Jakarta Pusat,Jakarta,"Gg. Ronggowarsito No. 18
+Parepare, JT 49878",850396148
+10,Toyota Bekasi Barat,Bekasi,"Jl. Rajiman No. 985
+Solok, KR 46483",+62 (462) 169 0279
+11,Toyota Makassar Barat,Makassar,"Gang Cihampelas No. 270
+Samarinda, KU 48628",-10188
+12,Toyota Palembang Selatan,Palembang,"Gang Sentot Alibasa No. 411
+Tangerang, ST 56986",+62 (0490) 564 8344
+13,Toyota Bandung Barat,Bandung,"Gg. Merdeka No. 431
+Kota Administrasi Jakarta Pusat, BA 47190",+62 (765) 748-5581
+14,Toyota Depok Utara,Depok,"Gg. Kebonjati No. 2
+Kotamobagu, Aceh 60356",-433
+15,Toyota Depok Selatan,Depok,"Gg. BKR No. 6
+Cirebon, SU 17648",(040) 857-8036
+16,Toyota Bandung Utara,Bandung,"Jalan Tubagus Ismail No. 8
+Cirebon, Kalimantan Tengah 63153",+62 (969) 357-7886
+17,Toyota Depok Barat,Depok,"Jalan Yos Sudarso No. 39
+Bau-Bau, MA 17883",+62 (0537) 067 9309
+18,Toyota Tangerang Utara,Tangerang,"Gang Jend. Sudirman No. 67
+Kupang, KI 68222",853471748
+19,Toyota Bandung Selatan,Bandung,"Gang K.H. Wahid Hasyim No. 3
+Tanjungbalai, Sumatera Utara 32745",(049) 356 5839
+20,Toyota Bandung Barat,Bandung,"Gg. Merdeka No. 99
+Padangpanjang, Jawa Tengah 00092",(090) 278 8586
+21,Toyota Bandung Utara,Bandung,"Gg. Gedebage Selatan No. 308
+Bukittinggi, Aceh 64378",+62 (225) 431 8619
+22,Toyota Bandung Utara,Bandung,"Jl. Otto Iskandardinata No. 83
+Tangerang, Papua Barat 54191",-619
+23,Toyota Depok Barat,Depok,"Jalan Pacuan Kuda No. 633
+Tidore Kepulauan, SN 46389",+62 (019) 643-6614
+24,Toyota Depok Utara,Depok,"Jalan Cihampelas No. 0
+Bogor, Gorontalo 79558",(087) 422 4606
+25,Toyota Depok Barat,Depok,"Gang PHH. Mustofa No. 6
+Singkawang, Riau 16788",088 776 4631
+26,Toyota Bandung Utara,Bandung,"Gg. Suniaraja No. 254
+Kediri, LA 78012",+62 (036) 122-6669
+27,Toyota Surabaya Selatan,Surabaya,"Gg. Rumah Sakit No. 4
+Bima, RI 41674",-8195
+28,Toyota Surabaya Timur,Surabaya,"Gg. Bangka Raya No. 52
+Langsa, Jawa Barat 50978",+62 (075) 182-0296
+29,Toyota Bandung Utara,Bandung,"Jl. Siliwangi No. 899
+Surakarta, Riau 54432",(0506) 758-2382
+30,Toyota Makassar Utara,Makassar,"Gg. Setiabudhi No. 2
+Ambon, Bengkulu 24941",+62 (74) 116 8529
+31,Toyota Tangerang Barat,Tangerang,"Jl. Dipatiukur No. 6
+Gorontalo, Nusa Tenggara Barat 17359",-961
+32,Toyota Tangerang Pusat,Tangerang,"Gg. Sukajadi No. 506
+Kotamobagu, Kalimantan Tengah 58450",828592489
+33,Toyota Depok Timur,Depok,"Gang Monginsidi No. 08
+Ternate, AC 80379",(012) 181 2347
+34,Toyota Bandung Barat,Bandung,"Jalan Monginsidi No. 5
+Prabumulih, ST 89781",-3691
+35,Toyota Jakarta Utara,Jakarta,"Gang Kapten Muslihat No. 572
+Banda Aceh, Sulawesi Tenggara 06275",(074) 048 2979
+36,Toyota Bekasi Pusat,Bekasi,"Jl. Moch. Ramdan No. 0
+Cirebon, PB 67294",(0796) 402-4847
+37,Toyota Makassar Utara,Makassar,"Gg. Moch. Toha No. 444
+Batam, BT 45770",-7273
+38,Toyota Jakarta Utara,Jakarta,"Gg. Sukajadi No. 1
+Malang, SU 87277",867557231
+39,Toyota Depok Timur,Depok,"Jl. Joyoboyo No. 64
+Tangerang Selatan, Aceh 85615",-5429
+40,Toyota Medan Barat,Medan,"Jl. Ahmad Yani No. 5
+Kotamobagu, Papua 57588",(040) 686-8178
+41,Toyota Medan Utara,Medan,"Gg. Cempaka No. 40
+Ternate, NB 75969",-4057
+42,Toyota Bandung Utara,Bandung,"Gang Rumah Sakit No. 430
+Pariaman, JT 33128",+62 (042) 817 7247
+43,Toyota Bekasi Barat,Bekasi,"Jalan Kiaracondong No. 16
+Yogyakarta, Banten 37867",-1191
+44,Toyota Palembang Barat,Palembang,"Jalan Rajiman No. 07
+Kupang, Aceh 01108",835699681
+45,Toyota Depok Barat,Depok,"Gang Asia Afrika No. 994
+Padang, Papua Barat 71118",+62 (0999) 523-8644
+46,Toyota Depok Utara,Depok,"Jalan W.R. Supratman No. 9
+Semarang, Sumatera Barat 67428",+62 (447) 399 4546
+47,Toyota Bekasi Barat,Bekasi,"Gang Ronggowarsito No. 26
+Magelang, AC 44892",(0354) 238 8740
+48,Toyota Jakarta Barat,Jakarta,"Gang Rungkut Industri No. 5
+Pariaman, ST 67093",(048) 872-4542
+49,Toyota Semarang Timur,Semarang,"Gang Wonoayu No. 34
+Tangerang Selatan, Sumatera Utara 10776",(0750) 820-1799
+50,Toyota Palembang Utara,Palembang,"Gang PHH. Mustofa No. 6
+Sibolga, MA 04212",+62 (89) 707-5583
